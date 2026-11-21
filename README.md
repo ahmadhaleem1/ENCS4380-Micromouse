@@ -1,3 +1,14 @@
+# Team 22 | Salsabil
+
+ENCS4380 Micromouse project. The source files and Makefile are at the repository root.
+
+- [Team Trello board](https://trello.com/b/nWli5GZQ/encs4380-team22-salsabil)
+- [M0 simulator setup notes](doccs/zaid-setup.md)
+- [Original starter-kit commit](https://github.com/1190693-anas/ENCS4380-Micromouse/commit/d089866)
+
+For a Windows simulator profile, set **Directory** to this checkout and **Run command** to the full path to the generated executable. For example, the wall-follower profile should point to the built example executable. The bundled practice mazes have matching goal files. Copy the selected maze's goal file to the ignored local file `mm_goal.txt` before running.
+
+
 # ENCS4380 Micromouse starter kit (HAL ENCS4380-2026/27-S1)
 
 This kit is the only code you get. You write the maze solver (`solver.c`)

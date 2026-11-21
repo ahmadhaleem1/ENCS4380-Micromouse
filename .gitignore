@@ -1,0 +1,6 @@
+*.exe
+*.o
+/solver
+/example_wallfollow
+/example
+/mm_goal.txt
